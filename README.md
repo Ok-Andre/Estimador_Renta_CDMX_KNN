@@ -351,6 +351,3 @@ python train.py
 
 La capa base del mapa se sirve desde Esri y requiere conexión a internet. Comprueba la conexión y que la red permita acceder a los servicios cartográficos externos.
 
-## Licencia y uso de datos
-
-Antes de publicar o redistribuir este proyecto, agrega la licencia que corresponda al código y confirma los permisos de uso del dataset, de las geometrías y de los servicios cartográficos. No se asigna una licencia automáticamente por incluir estos archivos.
