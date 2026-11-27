@@ -1,0 +1,152 @@
+{
+  "n_total": 28360,
+  "n_train": 22461,
+  "n_test": 5615,
+  "tope_precio_mxn": 13473.89,
+  "cortes_mxn": [
+    1113.47,
+    1950.0
+  ],
+  "conjunto_variables": "con_coordenadas",
+  "mejores_parametros": {
+    "knn__metric": "manhattan",
+    "knn__n_neighbors": 51,
+    "knn__weights": "distance"
+  },
+  "f1_macro_cv": 0.7031,
+  "knn": {
+    "exactitud": 0.7104,
+    "f1_macro": 0.7112
+  },
+  "referencia_a_clase_mas_frecuente": {
+    "exactitud": 0.3411,
+    "f1_macro": 0.1695
+  },
+  "referencia_b_moda_por_alcaldia_y_tipo": {
+    "exactitud": 0.5562,
+    "f1_macro": 0.528
+  },
+  "matriz_confusion": {
+    "etiquetas": [
+      "Bajo",
+      "Medio",
+      "Alto"
+    ],
+    "valores": [
+      [
+        1456,
+        325,
+        41
+      ],
+      [
+        340,
+        1175,
+        400
+      ],
+      [
+        122,
+        398,
+        1358
+      ]
+    ]
+  },
+  "reporte": {
+    "Bajo": {
+      "precision": 0.7591240875912408,
+      "recall": 0.7991218441273326,
+      "f1-score": 0.7786096256684492,
+      "support": 1822.0
+    },
+    "Medio": {
+      "precision": 0.619072708113804,
+      "recall": 0.6135770234986945,
+      "f1-score": 0.6163126147390506,
+      "support": 1915.0
+    },
+    "Alto": {
+      "precision": 0.754863813229572,
+      "recall": 0.7231096911608094,
+      "f1-score": 0.7386456350285558,
+      "support": 1878.0
+    },
+    "accuracy": 0.7104185218165627,
+    "macro avg": {
+      "precision": 0.7110202029782057,
+      "recall": 0.7119361862622787,
+      "f1-score": 0.7111892918120186,
+      "support": 5615.0
+    },
+    "weighted avg": {
+      "precision": 0.709934561865416,
+      "recall": 0.7104185218165627,
+      "f1-score": 0.7098917004054895,
+      "support": 5615.0
+    }
+  },
+  "exactitud_por_alcaldia": {
+    "Cuauhtémoc": {
+      "exactitud": 0.714,
+      "n": 2630
+    },
+    "Miguel Hidalgo": {
+      "exactitud": 0.74,
+      "n": 866
+    },
+    "Benito Juárez": {
+      "exactitud": 0.693,
+      "n": 612
+    },
+    "Coyoacán": {
+      "exactitud": 0.7,
+      "n": 416
+    },
+    "Venustiano Carranza": {
+      "exactitud": 0.731,
+      "n": 208
+    },
+    "Tlalpan": {
+      "exactitud": 0.681,
+      "n": 191
+    },
+    "Álvaro Obregón": {
+      "exactitud": 0.639,
+      "n": 169
+    },
+    "Iztacalco": {
+      "exactitud": 0.587,
+      "n": 126
+    },
+    "Gustavo A. Madero": {
+      "exactitud": 0.775,
+      "n": 111
+    },
+    "Azcapotzalco": {
+      "exactitud": 0.734,
+      "n": 79
+    },
+    "Cuajimalpa de Morelos": {
+      "exactitud": 0.627,
+      "n": 67
+    },
+    "Iztapalapa": {
+      "exactitud": 0.778,
+      "n": 63
+    },
+    "Xochimilco": {
+      "exactitud": 0.686,
+      "n": 35
+    },
+    "La Magdalena Contreras": {
+      "exactitud": 0.72,
+      "n": 25
+    },
+    "Tláhuac": {
+      "exactitud": 0.818,
+      "n": 11
+    },
+    "Milpa Alta": {
+      "exactitud": 1.0,
+      "n": 6
+    }
+  }
+}
