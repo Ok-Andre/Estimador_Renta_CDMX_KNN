@@ -12,10 +12,6 @@ __pycache__/
 .coverage
 htmlcov/
 
-# Local data and downloaded source dataset
-/listings.csv
-/data/
-
 # Local configuration and secrets
 .env
 .env.*
